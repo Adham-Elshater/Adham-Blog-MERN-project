@@ -1,0 +1,47 @@
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: #fafafa;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #9526a9;
+  margin-bottom: 20px;
+}
+
+.post-card {
+  background-color: #fff;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.post-card h2 {
+  margin: 0 0 10px;
+  color: #520e5e;
+}
+
+.post-card p {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.post-card button {
+  background-color: #9526a9;
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.post-card button:hover {
+  background-color: #520e5e;
+  transform: scale(1.05);
+}

@@ -1,0 +1,25 @@
+.view-container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.view-container h1 {
+  color: #9526a9;
+  margin-bottom: 10px;
+}
+
+.view-container .author {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.view-container .content {
+  font-size: 16px;
+  color: #333;
+  line-height: 1.6;
+}

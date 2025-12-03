@@ -1,0 +1,182 @@
+      
+:root {
+  --text-color: #000;    
+  --secondary-text: #333; 
+  --background-color: #e9ebee; 
+}
+
+/* Dark Mode */
+body.dark-mode {
+  --text-color: #fff;
+  --secondary-text: #ccc;
+  --background-color: #121212;
+}
+
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+
+.login span {
+  color: var(--secondary-text);
+}
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    background:#e9ebee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:100vh;
+    font-family: sans-serif;
+}
+.container{
+    .container {
+    width: 400px;      
+    max-width: 500px; 
+    margin: auto;
+    padding: 40px; 
+    height: auto; 
+    background-color: #fafafa; 
+    border-radius: 10px; 
+    box-shadow: 0 0 15px rgba(0,0,0,0.2); 
+}
+
+}
+
+.login ,.register{width: 100%;}
+
+.login{
+    float:left;
+    background-color: #fafafa;
+    height: 50%;
+    border-radius: 10px 0 0 10px;
+    text-align: center;
+    padding-top: 100px;
+    width: 200px;
+}
+.login h1{
+    margin-bottom: 40px;
+    font-size: 2.5em;
+    color: #9526a9;
+}
+
+input[type="email"] , input[type="password"]{
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 30px;
+    margin-right: 60px;
+    margin-left: 10px;
+    border:#9526a9;
+    background-color: #eeeeef;
+    border-radius: 10px;
+}
+input[type="text"] {
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 30px;
+    margin-right: 60px;
+    margin-left: 10px;
+    border:#9526a9;
+    background-color: #eeeeef;
+    border-radius: 10px;
+}
+
+input[type="checkbox"]{
+    float: left;
+    margin-right: 5px;
+    margin-left: 10px;
+}
+.login span{
+    float: left
+}
+.login a{
+    float: right;
+    text-decoration: none;
+    color: #000;
+    transition: 0.3s all ease-in-out;
+}
+.login a:hover{color: #9526a9;font-weight: bold}
+.login button{
+    width: 90%;
+    margin: 30px 0;
+    padding: 10px;
+    border: none;
+    background-color: #9526a9;
+    color: #fff;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s all ease-in-out;
+}
+.login button:hover{
+    width:95%;
+    font-size: 22px;
+    border-radius: 10px;
+    
+}
+.login hr{
+    width: 30%;
+    display: inline-block
+}
+
+.login p{
+    display: inline-block;
+    margin: 0px 10px 30px;
+}
+.login ul{
+    list-style: none;
+    margin-bottom:40px;  
+}
+.login ul li{
+    display: inline-block;
+    margin-right: 30px;
+    cursor: pointer;
+}
+.login ul li:hover{opacity: 0.6}
+.login ul li:last-child{margin-right: 0}
+.login .copyright{
+    display: inline-block;
+    float: none;
+}
+.register{
+    float: right;
+    background-image: linear-gradient(135deg, #23212f 5%, #9526a9 95%);
+    height: 80%;
+    color:#fff;
+    border-radius:  0 10px 10px  0;
+    text-align: center;
+    padding: 113px ;
+    
+    
+}
+.register h2{
+    margin: 30px 0;
+    font-size: 50px;
+    letter-spacing: 3px
+}
+.register p{
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+.register button{
+    text-align: center;
+    background-color: transparent;
+    border: 1px solid #FFF;
+    border-radius: 10px;
+    padding: 200px;
+    color: #fff;
+    font-size: 20px;
+    text-transform: uppercase;
+    transition:0.2s all  ease-in-out;
+}
+.register button:hover{
+    color: #9526a9;
+    background-color: #fff;
+    cursor: pointer;
+} 
